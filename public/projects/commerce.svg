@@ -1,0 +1,105 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="E-Commerce Backend API illustration">
+  <defs>
+    <linearGradient id="c-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07100a"/>
+      <stop offset="100%" stop-color="#060d15"/>
+    </linearGradient>
+    <linearGradient id="c-green" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="c-blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="320" fill="url(#c-bg)"/>
+  <pattern id="c-dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="0.9" fill="#1a2620"/>
+  </pattern>
+  <rect width="640" height="320" fill="url(#c-dots)" opacity="0.6"/>
+
+  <!-- Header bar -->
+  <rect x="0" y="0" width="640" height="38" fill="#040d08"/>
+  <rect x="20" y="12" width="6" height="14" rx="2" fill="#34d399"/>
+  <text x="34" y="24" fill="#34d399" font-size="10" font-family="ui-monospace, monospace" font-weight="700">E-Commerce API</text>
+  <text x="200" y="24" fill="#334155" font-size="9" font-family="ui-monospace, monospace">v2.4.1 · production</text>
+  <rect x="520" y="11" width="54" height="16" rx="8" fill="#052e16"/>
+  <text x="547" y="23" fill="#34d399" font-size="8" font-family="ui-monospace, monospace" text-anchor="middle">● Healthy</text>
+  <text x="589" y="24" fill="#475569" font-size="8" font-family="ui-monospace, monospace">Docker</text>
+
+  <!-- Service boxes row 1 -->
+  <!-- Auth Service -->
+  <rect x="20" y="52" width="128" height="72" rx="10" fill="#071410" stroke="#134e4a" stroke-width="1"/>
+  <text x="84" y="74" fill="#2dd4bf" font-size="9" font-family="ui-sans-serif, sans-serif" text-anchor="middle" font-weight="600">Auth Service</text>
+  <text x="36" y="92" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">POST /auth/register</text>
+  <text x="36" y="105" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">POST /auth/login</text>
+  <text x="36" y="118" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">GET  /auth/refresh</text>
+
+  <!-- Product Service -->
+  <rect x="164" y="52" width="128" height="72" rx="10" fill="#071410" stroke="#134e4a" stroke-width="1"/>
+  <text x="228" y="74" fill="#34d399" font-size="9" font-family="ui-sans-serif, sans-serif" text-anchor="middle" font-weight="600">Product Service</text>
+  <text x="180" y="92" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">GET  /products</text>
+  <text x="180" y="105" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">POST /products</text>
+  <text x="180" y="118" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">GET  /products/:id</text>
+
+  <!-- Cart Service -->
+  <rect x="308" y="52" width="128" height="72" rx="10" fill="#071410" stroke="#134e4a" stroke-width="1"/>
+  <text x="372" y="74" fill="#2dd4bf" font-size="9" font-family="ui-sans-serif, sans-serif" text-anchor="middle" font-weight="600">Cart Service</text>
+  <text x="324" y="92" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">POST /cart/add</text>
+  <text x="324" y="105" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">GET  /cart</text>
+  <text x="324" y="118" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">DELETE /cart/:id</text>
+
+  <!-- Order Service -->
+  <rect x="452" y="52" width="168" height="72" rx="10" fill="#071410" stroke="#134e4a" stroke-width="1"/>
+  <text x="536" y="74" fill="#34d399" font-size="9" font-family="ui-sans-serif, sans-serif" text-anchor="middle" font-weight="600">Order Service</text>
+  <text x="468" y="92" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">POST /orders/checkout</text>
+  <text x="468" y="105" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">GET  /orders/:userId</text>
+  <text x="468" y="118" fill="#475569" font-size="7.5" font-family="ui-monospace, monospace">PATCH /orders/:id/status</text>
+
+  <!-- Connecting line -->
+  <line x1="148" y1="88" x2="164" y2="88" stroke="#134e4a" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <line x1="292" y1="88" x2="308" y2="88" stroke="#134e4a" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <line x1="436" y1="88" x2="452" y2="88" stroke="#134e4a" stroke-width="1.2" stroke-dasharray="3 2"/>
+
+  <!-- Data layer label -->
+  <text x="20" y="148" fill="#334155" font-size="8" font-family="ui-monospace, monospace" letter-spacing="1.5">DATA LAYER</text>
+
+  <!-- PostgreSQL -->
+  <rect x="20" y="158" width="118" height="58" rx="10" fill="#060f1a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="79" y="180" fill="#60a5fa" font-size="9" font-family="ui-sans-serif, sans-serif" text-anchor="middle" font-weight="600">PostgreSQL</text>
+  <text x="36" y="197" fill="#475569" font-size="7" font-family="ui-monospace, monospace">users  orders  products</text>
+  <text x="36" y="210" fill="#475569" font-size="7" font-family="ui-monospace, monospace">carts  payments  inventory</text>
+
+  <!-- Redis -->
+  <rect x="154" y="158" width="96" height="58" rx="10" fill="#1a0808" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="202" y="180" fill="#f87171" font-size="9" font-family="ui-sans-serif, sans-serif" text-anchor="middle" font-weight="600">Redis</text>
+  <text x="166" y="197" fill="#475569" font-size="7" font-family="ui-monospace, monospace">session cache</text>
+  <text x="166" y="210" fill="#475569" font-size="7" font-family="ui-monospace, monospace">product cache</text>
+
+  <!-- Docker -->
+  <rect x="266" y="158" width="96" height="58" rx="10" fill="#060f1a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="314" y="180" fill="#38bdf8" font-size="9" font-family="ui-sans-serif, sans-serif" text-anchor="middle" font-weight="600">Docker</text>
+  <text x="278" y="197" fill="#475569" font-size="7" font-family="ui-monospace, monospace">3 containers</text>
+  <text x="278" y="210" fill="#475569" font-size="7" font-family="ui-monospace, monospace">compose.yml</text>
+
+  <!-- JWT -->
+  <rect x="378" y="158" width="96" height="58" rx="10" fill="#0a0a1a" stroke="#312e81" stroke-width="1"/>
+  <text x="426" y="180" fill="#a78bfa" font-size="9" font-family="ui-sans-serif, sans-serif" text-anchor="middle" font-weight="600">JWT Auth</text>
+  <text x="390" y="197" fill="#475569" font-size="7" font-family="ui-monospace, monospace">access token</text>
+  <text x="390" y="210" fill="#475569" font-size="7" font-family="ui-monospace, monospace">refresh token</text>
+
+  <!-- Payment -->
+  <rect x="490" y="158" width="130" height="58" rx="10" fill="#0a0f07" stroke="#134e4a" stroke-width="1"/>
+  <text x="555" y="180" fill="#34d399" font-size="9" font-family="ui-sans-serif, sans-serif" text-anchor="middle" font-weight="600">Payment Gateway</text>
+  <text x="506" y="197" fill="#475569" font-size="7" font-family="ui-monospace, monospace">Razorpay / Stripe</text>
+  <text x="506" y="210" fill="#475569" font-size="7" font-family="ui-monospace, monospace">webhook verified</text>
+
+  <!-- Response console -->
+  <rect x="20" y="228" width="600" height="80" rx="10" fill="#040d08" stroke="#134e4a" stroke-width="1"/>
+  <text x="36" y="248" fill="#334155" font-size="8" font-family="ui-monospace, monospace" letter-spacing="1">RESPONSE LOG</text>
+  <text x="36" y="266" fill="#34d399" font-size="8" font-family="ui-monospace, monospace">200  GET  /products?page=1&amp;limit=20  →  {items: 20, total: 248, cached: true}</text>
+  <text x="36" y="280" fill="#60a5fa" font-size="8" font-family="ui-monospace, monospace">201  POST /orders/checkout  →  {orderId: "ORD-8821", status: "processing"}</text>
+  <text x="36" y="294" fill="#a78bfa" font-size="8" font-family="ui-monospace, monospace">200  GET  /cart  →  {items: 3, subtotal: 1249.00, currency: "INR"}  p95: 18ms</text>
+</svg>

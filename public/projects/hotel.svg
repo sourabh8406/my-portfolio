@@ -1,0 +1,148 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hotel Management System dashboard illustration">
+  <defs>
+    <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060d1a"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="h-blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="h-green" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="640" height="320" fill="url(#h-bg)"/>
+
+  <!-- grid dots -->
+  <pattern id="h-dots" x="0" y="0" width="32" height="32" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="#1e293b"/>
+  </pattern>
+  <rect width="640" height="320" fill="url(#h-dots)" opacity="0.5"/>
+
+  <!-- sidebar -->
+  <rect x="0" y="0" width="140" height="320" fill="#070f1e" opacity="0.9"/>
+  <rect x="0" y="0" width="140" height="320" fill="none" stroke="#1e2d45" stroke-width="1"/>
+
+  <!-- sidebar brand -->
+  <rect x="16" y="18" width="28" height="28" rx="8" fill="url(#h-blue)"/>
+  <text x="30" y="37" fill="white" font-size="13" font-family="ui-monospace, monospace" text-anchor="middle" font-weight="700">H</text>
+  <text x="54" y="33" fill="#f8fafc" font-size="10" font-family="ui-sans-serif, sans-serif" font-weight="600">HotelPMS</text>
+
+  <!-- sidebar nav items -->
+  <rect x="12" y="64" width="116" height="28" rx="7" fill="#1e3a5f"/>
+  <text x="24" y="83" fill="#93c5fd" font-size="9" font-family="ui-sans-serif, sans-serif" font-weight="500">▦  Dashboard</text>
+
+  <text x="24" y="114" fill="#475569" font-size="9" font-family="ui-sans-serif, sans-serif">⊞  Rooms</text>
+  <text x="24" y="138" fill="#475569" font-size="9" font-family="ui-sans-serif, sans-serif">📋  Bookings</text>
+  <text x="24" y="162" fill="#475569" font-size="9" font-family="ui-sans-serif, sans-serif">👤  Guests</text>
+  <text x="24" y="186" fill="#475569" font-size="9" font-family="ui-sans-serif, sans-serif">💳  Payments</text>
+  <text x="24" y="210" fill="#475569" font-size="9" font-family="ui-sans-serif, sans-serif">📊  Reports</text>
+
+  <!-- main area -->
+  <!-- topbar -->
+  <rect x="140" y="0" width="500" height="44" fill="#07101f"/>
+  <text x="160" y="26" fill="#64748b" font-size="10" font-family="ui-sans-serif, sans-serif">Dashboard</text>
+  <text x="210" y="26" fill="#334155" font-size="10">/</text>
+  <text x="222" y="26" fill="#94a3b8" font-size="10" font-family="ui-sans-serif, sans-serif">Overview</text>
+  <!-- avatar -->
+  <circle cx="614" cy="22" r="12" fill="#1e3a5f"/>
+  <text x="614" y="26" fill="#93c5fd" font-size="9" font-family="ui-monospace, monospace" text-anchor="middle" font-weight="700">SM</text>
+
+  <!-- stat cards row -->
+  <!-- card 1: rooms -->
+  <rect x="152" y="56" width="108" height="62" rx="10" fill="#0b1628" stroke="#1e2d45" stroke-width="1"/>
+  <text x="166" y="76" fill="#64748b" font-size="8" font-family="ui-sans-serif, sans-serif">Total Rooms</text>
+  <text x="166" y="98" fill="#f8fafc" font-size="20" font-family="ui-monospace, monospace" font-weight="600">48</text>
+  <text x="205" y="98" fill="#34d399" font-size="8" font-family="ui-sans-serif, sans-serif">+4</text>
+  <rect x="200" y="106" width="48" height="4" rx="2" fill="#1e3a5f"/>
+  <rect x="200" y="106" width="36" height="4" rx="2" fill="url(#h-blue)"/>
+
+  <!-- card 2: bookings -->
+  <rect x="272" y="56" width="108" height="62" rx="10" fill="#0b1628" stroke="#1e2d45" stroke-width="1"/>
+  <text x="286" y="76" fill="#64748b" font-size="8" font-family="ui-sans-serif, sans-serif">Bookings Today</text>
+  <text x="286" y="98" fill="#f8fafc" font-size="20" font-family="ui-monospace, monospace" font-weight="600">12</text>
+  <text x="318" y="98" fill="#34d399" font-size="8" font-family="ui-sans-serif, sans-serif">↑ 8%</text>
+
+  <!-- card 3: revenue -->
+  <rect x="392" y="56" width="108" height="62" rx="10" fill="#0b1628" stroke="#1e2d45" stroke-width="1"/>
+  <text x="406" y="76" fill="#64748b" font-size="8" font-family="ui-sans-serif, sans-serif">Revenue</text>
+  <text x="406" y="98" fill="#f8fafc" font-size="16" font-family="ui-monospace, monospace" font-weight="600">₹48,200</text>
+  <text x="406" y="112" fill="#34d399" font-size="8" font-family="ui-sans-serif, sans-serif">↑ 14% this month</text>
+
+  <!-- card 4: occupancy -->
+  <rect x="512" y="56" width="116" height="62" rx="10" fill="#0b1628" stroke="#1e2d45" stroke-width="1"/>
+  <text x="526" y="76" fill="#64748b" font-size="8" font-family="ui-sans-serif, sans-serif">Occupancy</text>
+  <text x="526" y="98" fill="#f8fafc" font-size="20" font-family="ui-monospace, monospace" font-weight="600">76%</text>
+  <circle cx="595" cy="87" r="18" fill="none" stroke="#1e3a5f" stroke-width="4"/>
+  <circle cx="595" cy="87" r="18" fill="none" stroke="#6366f1" stroke-width="4" stroke-dasharray="85 27" stroke-dashoffset="27" stroke-linecap="round"/>
+
+  <!-- booking table -->
+  <rect x="152" y="132" width="308" height="164" rx="10" fill="#0b1628" stroke="#1e2d45" stroke-width="1"/>
+  <text x="168" y="152" fill="#f8fafc" font-size="10" font-family="ui-sans-serif, sans-serif" font-weight="600">Recent Bookings</text>
+  <!-- header -->
+  <rect x="152" y="158" width="308" height="20" fill="#070f1e"/>
+  <text x="168" y="172" fill="#475569" font-size="8" font-family="ui-sans-serif, sans-serif">Guest</text>
+  <text x="260" y="172" fill="#475569" font-size="8" font-family="ui-sans-serif, sans-serif">Room</text>
+  <text x="318" y="172" fill="#475569" font-size="8" font-family="ui-sans-serif, sans-serif">Check-in</text>
+  <text x="400" y="172" fill="#475569" font-size="8" font-family="ui-sans-serif, sans-serif">Status</text>
+  <!-- rows -->
+  <line x1="152" y1="178" x2="460" y2="178" stroke="#1e2d45" stroke-width="1"/>
+  <text x="168" y="195" fill="#94a3b8" font-size="8" font-family="ui-sans-serif, sans-serif">Arjun Sharma</text>
+  <text x="260" y="195" fill="#94a3b8" font-size="8" font-family="ui-monospace, monospace">204</text>
+  <text x="318" y="195" fill="#94a3b8" font-size="8" font-family="ui-sans-serif, sans-serif">Aug 20</text>
+  <rect x="400" y="186" width="40" height="14" rx="7" fill="#052e16"/>
+  <text x="420" y="196" fill="#34d399" font-size="7" font-family="ui-sans-serif, sans-serif" text-anchor="middle">Confirmed</text>
+
+  <line x1="152" y1="200" x2="460" y2="200" stroke="#1e2d45" stroke-width="1"/>
+  <text x="168" y="217" fill="#94a3b8" font-size="8" font-family="ui-sans-serif, sans-serif">Priya Nair</text>
+  <text x="260" y="217" fill="#94a3b8" font-size="8" font-family="ui-monospace, monospace">118</text>
+  <text x="318" y="217" fill="#94a3b8" font-size="8" font-family="ui-sans-serif, sans-serif">Aug 21</text>
+  <rect x="400" y="208" width="40" height="14" rx="7" fill="#1e1a2e"/>
+  <text x="420" y="218" fill="#a78bfa" font-size="7" font-family="ui-sans-serif, sans-serif" text-anchor="middle">Pending</text>
+
+  <line x1="152" y1="222" x2="460" y2="222" stroke="#1e2d45" stroke-width="1"/>
+  <text x="168" y="239" fill="#94a3b8" font-size="8" font-family="ui-sans-serif, sans-serif">Rahul Gupta</text>
+  <text x="260" y="239" fill="#94a3b8" font-size="8" font-family="ui-monospace, monospace">301</text>
+  <text x="318" y="239" fill="#94a3b8" font-size="8" font-family="ui-sans-serif, sans-serif">Aug 22</text>
+  <rect x="400" y="230" width="40" height="14" rx="7" fill="#052e16"/>
+  <text x="420" y="240" fill="#34d399" font-size="7" font-family="ui-sans-serif, sans-serif" text-anchor="middle">Confirmed</text>
+
+  <line x1="152" y1="244" x2="460" y2="244" stroke="#1e2d45" stroke-width="1"/>
+  <text x="168" y="261" fill="#94a3b8" font-size="8" font-family="ui-sans-serif, sans-serif">Sneha Patel</text>
+  <text x="260" y="261" fill="#94a3b8" font-size="8" font-family="ui-monospace, monospace">410</text>
+  <text x="318" y="261" fill="#94a3b8" font-size="8" font-family="ui-sans-serif, sans-serif">Aug 23</text>
+  <rect x="400" y="252" width="50" height="14" rx="7" fill="#1a0f0e"/>
+  <text x="425" y="262" fill="#fca5a5" font-size="7" font-family="ui-sans-serif, sans-serif" text-anchor="middle">Cancelled</text>
+
+  <line x1="152" y1="266" x2="460" y2="266" stroke="#1e2d45" stroke-width="1"/>
+  <text x="168" y="283" fill="#94a3b8" font-size="8" font-family="ui-sans-serif, sans-serif">Vikram Singh</text>
+  <text x="260" y="283" fill="#94a3b8" font-size="8" font-family="ui-monospace, monospace">205</text>
+  <text x="318" y="283" fill="#94a3b8" font-size="8" font-family="ui-sans-serif, sans-serif">Aug 24</text>
+  <rect x="400" y="274" width="40" height="14" rx="7" fill="#052e16"/>
+  <text x="420" y="284" fill="#34d399" font-size="7" font-family="ui-sans-serif, sans-serif" text-anchor="middle">Confirmed</text>
+
+  <!-- mini chart -->
+  <rect x="472" y="132" width="156" height="164" rx="10" fill="#0b1628" stroke="#1e2d45" stroke-width="1"/>
+  <text x="488" y="152" fill="#f8fafc" font-size="9" font-family="ui-sans-serif, sans-serif" font-weight="600">Weekly Revenue</text>
+  <polyline points="488,270 508,248 528,255 548,234 568,242 588,220 608,228" fill="none" stroke="url(#h-blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="488,270 508,248 528,255 548,234 568,242 588,220 608,228" fill="url(#h-blue)" fill-opacity="0.06"/>
+  <circle cx="588" cy="220" r="3" fill="#6366f1"/>
+  <text x="488" y="290" fill="#475569" font-size="7" font-family="ui-sans-serif, sans-serif">Mon</text>
+  <text x="520" y="290" fill="#475569" font-size="7" font-family="ui-sans-serif, sans-serif">Tue</text>
+  <text x="552" y="290" fill="#475569" font-size="7" font-family="ui-sans-serif, sans-serif">Wed</text>
+  <text x="584" y="290" fill="#475569" font-size="7" font-family="ui-sans-serif, sans-serif">Thu</text>
+
+  <!-- tech stack badges -->
+  <rect x="152" y="304" width="48" height="13" rx="6" fill="#0f2744"/>
+  <text x="176" y="314" fill="#93c5fd" font-size="7" font-family="ui-monospace, monospace" text-anchor="middle">Spring Boot</text>
+  <rect x="206" y="304" width="32" height="13" rx="6" fill="#0f2744"/>
+  <text x="222" y="314" fill="#93c5fd" font-size="7" font-family="ui-monospace, monospace" text-anchor="middle">React</text>
+  <rect x="244" y="304" width="30" height="13" rx="6" fill="#0f1a0f"/>
+  <text x="259" y="314" fill="#6ee7b7" font-size="7" font-family="ui-monospace, monospace" text-anchor="middle">MySQL</text>
+  <rect x="280" y="304" width="44" height="13" rx="6" fill="#1a0f0f"/>
+  <text x="302" y="314" fill="#fca5a5" font-size="7" font-family="ui-monospace, monospace" text-anchor="middle">Spring Sec</text>
+</svg>
