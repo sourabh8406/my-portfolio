@@ -115,7 +115,7 @@ export const portfolio = {
       location: 'Odisha, India',
       start: '2025',
       end: '2028',
-      detail: 'CGPA: 7.0 / 10.0',
+      detail: 'CGPA: 7.5 / 10.0',
     },
     {
       id: 'diploma-cs',
